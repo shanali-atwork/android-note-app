@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="name">Name</string>
+    <string name="demo_credentials">Demo login: eve.holt@reqres.in / cityslicka</string>
+    <string name="demo_register_hint">ReqRes demo only accepts: eve.holt@reqres.in (any password 6+ chars)</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="welcome">Welcome, %1$s</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="notes">Notes</string>
+    <string name="profile">Profile</string>
+    <string name="history">History</string>
+    <string name="history_subtitle">Last 20 note activities</string>
+    <string name="clear">Clear</string>
+    <string name="empty_history">No activity yet. Add, edit, or delete notes to see history.</string>
+    <string name="history_added">Added note</string>
+    <string name="history_edited">Edited note</string>
+    <string name="history_deleted">Deleted note</string>
+    <string name="logout">Logout</string>
+    <string name="logout_message">Are you sure you want to logout?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="add_note">Add note</string>
+    <string name="edit_note">Edit note</string>
+    <string name="title">Title</string>
+    <string name="content">Content</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="empty_notes">No notes yet. Tap + to add one.</string>
+    <string name="open_notes">Open Notes</string>
+    <string name="go_to_notes">Go to your notes</string>
+</resources>
